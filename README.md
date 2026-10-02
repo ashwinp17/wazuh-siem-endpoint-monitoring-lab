@@ -1,4 +1,4 @@
-# Cybersecurity Lab — Wazuh SIEM & Endpoint Monitoring
+# Wazuh SIEM & Endpoint Monitoring
 
 ## Project Overview
 
